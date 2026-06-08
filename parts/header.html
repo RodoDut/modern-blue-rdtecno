@@ -1,0 +1,59 @@
+<!-- wp:html -->
+<header class="mbt-header" role="banner">
+
+    <a class="mbt-logo" href="/">
+        <div class="mbt-logo-diamonds" aria-hidden="true">
+            <span class="d1"></span>
+            <span class="d2"></span>
+            <span class="d3"></span>
+            <span class="d4"></span>
+        </div>
+        <div class="mbt-logo-text">
+            CORRALÓN <small>de materiales</small>
+        </div>
+    </a>
+
+    <div class="mbt-search" role="search">
+        <input
+            type="text"
+            id="mbt-search-input"
+            placeholder="Buscar productos, marcas, SKU..."
+            aria-label="Buscar productos"
+            autocomplete="off"
+        >
+        <button type="button" id="mbt-search-btn" aria-label="Buscar"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+    </div>
+
+    <div class="mbt-header-actions">
+        <button
+            type="button"
+            id="mbt-search-toggle"
+            class="mbt-search-toggle"
+            aria-label="Buscar"
+            aria-expanded="false"
+            aria-controls="mbt-search-mobile"
+        ><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+        <a href="#" id="mbt-cart-link" class="mbt-cart" aria-label="Ver carrito">
+            &#128722;
+            <span class="mbt-cart-badge" id="mbt-cart-count" hidden></span>
+        </a>
+    </div>
+
+</header>
+
+<div
+    class="mbt-search-mobile"
+    id="mbt-search-mobile"
+    role="search"
+    aria-hidden="true"
+>
+    <input
+        type="text"
+        id="mbt-search-input-mobile"
+        placeholder="Buscar productos, marcas, SKU..."
+        aria-label="Buscar productos"
+        autocomplete="off"
+    >
+    <button type="button" id="mbt-search-btn-mobile" aria-label="Buscar"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+</div>
+<!-- /wp:html -->

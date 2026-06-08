@@ -1,0 +1,46 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "settings": {
+        "color": {
+            "palette": [
+                { "slug": "background",    "color": "#F4F6F8", "name": "Background"     },
+                { "slug": "surface",       "color": "#FFFFFF",  "name": "Surface"        },
+                { "slug": "text",          "color": "#1C2B3A",  "name": "Text"           },
+                { "slug": "muted",         "color": "#5A6A78",  "name": "Muted"          },
+                { "slug": "border",        "color": "#DDE3EA",  "name": "Border"         },
+                { "slug": "primary",       "color": "#3A8FD4",  "name": "Primary"        },
+                { "slug": "primary-dark",  "color": "#2270AE",  "name": "Primary Dark"   },
+                { "slug": "primary-light", "color": "#EBF4FC",  "name": "Primary Light"  },
+                { "slug": "accent",        "color": "#7BBF3A",  "name": "Accent"         },
+                { "slug": "accent-dark",   "color": "#5A9420",  "name": "Accent Dark"    },
+                { "slug": "header-bg",     "color": "#1C2B3A",  "name": "Header Background" }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                {
+                    "slug": "barlow",
+                    "name": "Barlow",
+                    "fontFamily": "Barlow, sans-serif"
+                },
+                {
+                    "slug": "barlow-condensed",
+                    "name": "Barlow Condensed",
+                    "fontFamily": "'Barlow Condensed', sans-serif"
+                }
+            ]
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "#F4F6F8",
+            "text": "#1C2B3A"
+        },
+        "typography": {
+            "fontFamily": "Barlow, sans-serif",
+            "fontSize": "15px",
+            "lineHeight": "1.6"
+        }
+    }
+}
